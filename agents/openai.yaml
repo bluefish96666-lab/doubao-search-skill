@@ -1,0 +1,4 @@
+interface:
+  display_name: "Doubao Search"
+  short_description: "Search the web through Volcengine Doubao Search Custom API."
+  default_prompt: "Use Doubao Search to retrieve current Chinese web results and source-backed snippets."
